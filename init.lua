@@ -20,7 +20,7 @@ vim.opt.cinoptions=":0,l1,g0,(0,W4,m1"
 
 -- Neovide
 if vim.g.neovide then
-    vim.o.guifont = "IosevkaNerdFontMono:h18"
+    vim.o.guifont = "Iosevka:h18"
     vim.g.neovide_position_animation_length = 0
     vim.g.neovide_scroll_animation_length = 0
     vim.g.neovide_scroll_animation_far_lines = 0
